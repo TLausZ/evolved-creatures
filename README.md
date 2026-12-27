@@ -16,7 +16,7 @@ connections make pairs of legs. The physics is [MuJoCo](https://mujoco.org/),
 compiled to WebAssembly through its
 [JavaScript bindings](https://github.com/google-deepmind/mujoco/tree/main/wasm).
 
-Live: https://tlausz.github.io/Playground/evolvedCreatures/
+Live: https://tlausz.github.io/evolved-creatures/
 
 ![A creature made of orange, blue and green limbs pushes its way through the loose balls of the course](preview.webp)
 
@@ -123,6 +123,6 @@ palette. `scripts/build_offline.py` makes the standalone copy.
 
 ## License
 
-MIT, like the rest of the repository. The page loads MuJoCo (Apache-2.0) and
+[MIT](LICENSE). The page loads MuJoCo (Apache-2.0) and
 Three.js (MIT) from jsDelivr. The offline copy embeds both, so if you pass it
 on, include their license texts.
